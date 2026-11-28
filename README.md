@@ -437,8 +437,22 @@ The Field Assembly Kit crate has been replaced to preserve the UAC logo, rather 
 ![field-assembly-kit](./screenshots/field-assembly-kit.png)  
 _Credits: Yholl, id Software_
 
+#### Ladders
+
+The Ladder has been replaced with a more thematic one.
+
+![ladder](./screenshots/ladder.png)  
+_Credits: Neoworm, Midway, Craneo_
+
 ---
 ### Other Changes
+
+#### Plant Bits
+
+The plant bits that sprout up as a result of consuming or processing `HDHealingMagic` have been replaced with a more fitting set.
+
+![plant-bits](./screenshots/plant-bits.png)  
+_Credits: Neoworm, Craneo_
 
 #### Font Changes
 - BIGFONT has been replaced with Jimmy's StatusReport BigFont, which takes inspiration from ID Software's statusbar font.

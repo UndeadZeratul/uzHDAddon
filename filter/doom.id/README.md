@@ -185,3 +185,12 @@ Replaces the Chex Quest Flemoid sprites with a more fitting "id Doom" flavored S
 
 ![flemoid](../../screenshots/flemoid.png)  
 _Credits: Carbine Dioxide_
+
+### Item Sprite Changes
+
+#### Jetpack
+
+The Jetpack has been replaced with one that fits the id Doom IP better, as well as display the UAC branding.
+
+![jetpack](../../screenshots/jetpack.png)  
+_Credits: id Software, 3d Realms, Amuscaria, Raven Software, Wolfendoom, Craneo_
