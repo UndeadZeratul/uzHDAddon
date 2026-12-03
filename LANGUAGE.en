@@ -71,7 +71,7 @@ TAG_CHAINSAW                     = "Volt BEV-93 \"Eager Beaver\" Chainsaw";
 TAG_PISTOL                       = "Grokk 15 9x22mm Pistol";
 TAG_REVOLVER                     = "Buger \"Deinonychus\" .355 Masterball Revolver";
 TAG_SMG                          = "H&M MP-46 9x22mm Heavy Automatic Pistol";
-TAG_HUNTER                       = "DiFranco SPOS-E28 \"Hunter\" 12ga Pump-Action Shotgun";
+TAG_HUNTER                       = "Hastoff \"Hunter\" 12ga Pump-Action Shotgun";
 TAG_SLAYER                       = "Cavalry Arms SL-41 \"Slayer\" 12ga Double-Barreled Shotgun";
 TAG_ZM66                         = "Volt ZM66 4.26mm Assault Rifle";
 TAG_VULC                         = "Volt Mk. III \"Vulcanette\" 4.26mm Rotary Support Weapon";
@@ -89,6 +89,7 @@ TAG_BFG9000                      = "Botis Field Glyph v9.0";
 
 // 1337Weps
 TAG_AA12                         = "AA-12 12ga Automatic Assault Shotgun";
+TAG_AJM                          = "A.J.M. .355 Masterball PDW";
 TAG_AURY                         = "VPF Arms \"Aurochs\" .451 Single-Action Revolver";
 TAG_AUTO5                        = "M&S LTD \"Baileya\" 12ga Slug Rifle";
 TAG_BPX	                         = "LIG Mauer BPX 9x22mm Carbine";
@@ -96,6 +97,7 @@ TAG_CBT                          = "Concussive Blast Transmitter";
 TAG_COYOTE                       = "VPF Arms \"Wild Coyote\" .451 Automag Handgun";
 TAG_DMR                          = "PG667 4.26mm Designated Marksman Rifle";
 TAG_KIL7                         = "VPF Arms \"Killer7\" .500 S&W Handgun";
+TAG_MML                          = "Rotary Missile Launcher";
 TAG_NSB                          = "L&M Mk. IV \"Boss\" 7.76mm Bolt-Action Rifle";
 TAG_QUADSHOT                     = "\"Deliverer\" 12ga Quad-Barreled Shotgun";
 TAG_SHAK12                       = "\"Brahmastra\" .500 S&W Rifle";
@@ -121,6 +123,12 @@ TAG_MODEST                       = "AceCorp \"Modest\" .500 S&W Railgun";
 
 // Altis O/U Shotgun
 TAG_ALTIS                        = "Altis \"Over-and-Under\" 12ga Shotgun";
+
+// Duke's Nukes
+TAG_LASER_TRIPBOMB               = "DukeTek Laser Trip-Bombs";
+TAG_PIPEBOMB                     = "DukeTek Pipe Bombs";
+TAG_PIPEBOMB_DETONATOR           = "Detonator";
+TAG_RIPPER                       = "Duketha Ripper 4.26mm Triple-Barreled Machinegun"
 
 // Cross Pulse ThunderBuster
 TAG_XTB                          = "H&M Mk. XI \"Thunder Buster\" Polaric Charge Projector";
@@ -172,7 +180,7 @@ PEPPER_TAG_MAULER                = "DAIMAOU \"Mauler\" Gretchenfrage Cannon";
 PEPPER_TAG_ODDBALL               = "CEA \"O.D.B.A.L.\" Energy Pistol";
 PEPPER_TAG_OTIS                  = "KAG Otis-5 .500 S&W Revolver";
 PEPPER_TAG_P90                   = "L&M BreakerTek P90 9x25mm NDM PDW";
-PEPPER_TAG_PLASMAPISTOL          = "Plasma Pistol";
+PEPPER_TAG_PLASMAPISTOL          = "CEA Plasma Pistol";
 PEPPER_TAG_RUBYMASER             = "Rubicon AEF-322c \"Ruby Maser\" Microwave Laser";
 PEPPER_TAG_SAWEDSLAYER           = "Cavalry Arms SL-41 \"Slayer\" 12ga Double-Barreled Shotgun";
 PEPPER_TAG_SCOPEDREVOLVER        = "Buger \"Deinonychus\" .355 Masterball Revolver";
@@ -237,10 +245,10 @@ TAG_10PSLECT                     = "Volt N1911 \"Delta Elite\" 10mm Pistol";
 TAG_C19                          = "Duketha N1911 .45 ACP Pistol";
 TAG_COMBATSHOTGUN                = "Duketha N37 12ga Combat Shotgun";
 TAG_DM93PLASMA                   = "DM-93 \"Plasma Buster\" Experimental Beam Projector";
-TAG_DOOMHUNT                     = "DiFranco SPOS-E19 \"Hunter\" 12ga Pump-Action Shotgun";
-TAG_DUCKHUNT                     = "DiFranco SPOS-D42 \"Hunter\" 20ga Pump-Action Shotgun";
+TAG_DOOMHUNT                     = "Hastoff \"Hunter\" 12ga Pump-Action Shotgun";
+TAG_DUCKHUNT                     = "Hastoff \"Duck Hunter\" 20ga Pump-Action Shotgun";
 TAG_DYNAMITE                     = "Dynamite";
-TAG_EXPLOSIVESHOTGUN             = "DiFranco SPOS-E44 \"Gatherer\" 12ga Pump-Action Shotgun";
+TAG_EXPLOSIVESHOTGUN             = "Hastoff \"Gatherer\" 12ga Pump-Action Shotgun";
 TAG_FLAREGUN                     = "Flare Gun";
 TAG_FP45                         = "FP-45 \"Liberator\" .45 ACP Pistol";
 TAG_FRAGCANNON                   = "\"Frag Cannon\" Frag Grenade Launcher";
@@ -250,8 +258,8 @@ TAG_HPUPPY                       = "Suppressed Grokk 15 9x22mm Pistol";
 TAG_HZMIRREGULAR                 = "Volt ZM66 4.26mm Assault Rifle";
 TAG_HZMREGULAR                   = "Volt ZM66 4.26mm Assault Rifle";
 TAG_HZMSEMI                      = "Volt ZM66 4.26mm Assault Rifle";
-TAG_JUANAUTO                     = "Mouletta \"Juan\" 9x22mm Horsehoe Pistol";
-TAG_JUANPIS                      = "Mouletta \"Juan\" 9x22mm Horsehoe Pistol";
+TAG_JUANAUTO                     = "Mouletta \"Juan\" 9x22mm Horseshoe Pistol";
+TAG_JUANPIS                      = "Mouletta \"Juan\" 9x22mm Horseshoe Pistol";
 TAG_LESSLETHALHUNTER             = "Bernoulli M1053 12ga Pump-Action Shotgun";
 TAG_METALFLAREGUN                = "Steel Flare Gun";
 TAG_MINERVA                      = "\"Minerva\" 9x22mm Rotary Support Weapon";
@@ -269,7 +277,7 @@ TAG_TT33                         = "TT-33 7.62mm Tokarev Pistol";
 
 // RRRR Weapons
 TAG_BRONTOBUDDY                  = "Freeley Mk. VII \"Brontornis\" 35mm Ultralight Cannon";
-TAG_KHLEB                        = "DiFranco SPOS-E33 \"Khleb\" 12ga Pump-Action Shotgun";
+TAG_KHLEB                        = "Stuleg \"Khleb\" 4ga Pump-Action Shotgun";
 TAG_REAPER                       = "Satichon \"Reaper\" 12ga Automatic Combat Shotgun";
 TAG_REAPER_GL                    = "Satichon \"Reaper\" 12ga Automatic Combat Shotgun";
 TAG_REAPER_ZM                    = "Satichon \"Reaper\" 12ga Automatic Combat Shotgun";
@@ -285,9 +293,23 @@ TAG_CLAYMORE                     = "Claymore Mines";
 TAG_CLAYMORE_BOX                 = "Box of Claymore Mines";
 TAG_LANDMINE                     = "Land Mines";
 TAG_LANDMINE_BOX                 = "Box of Land Mines";
-TAG_LASER_TRIPBOMB               = "Laser Trip-Bombs";
-TAG_PIPEBOMB                     = "Pipe Bombs";
-TAG_PIPEBOMB_DETONATOR           = "Detonator";
+TAG_SPAS12                       = "DiFranco SPOS-12 12ga Pump-Action Shotgun";
+
+// Viridian Armoury
+CO2NADE_TAG                      = "CO2 Fire Suppression Grenade";
+QUEEN_TAG                        = "\"Queen\" .066 Bore Scatter Gun";
+TAG_CLEAVER                      = "Cleaver";
+TAG_DUMBO                        = "\"Dumbo\" 20mm Grenade Launcher";
+TAG_E54                          = "E54 Reconnaissance Rifle";
+TAG_HALBERT                      = "Halbert";
+TAG_NAILGUN                      = "Virid Inc. Electro Magnetic Nailgun";
+TAG_NAILPISTOL                   = "Virid Inc. Nail Pistol";
+TAG_PARTISAN                     = "Partisan";
+TAG_PIPEWRENCH                   = "Pipe Wrench";
+TAG_SABRE                        = "Cavalry Sabre";
+TAG_SATYA                        = "\"Satya\" 8mm Light Cannon";
+TAG_SCANNON                      = "Portable Shell Cannon";
+TAG_VASWANI                      = "\"Vaswani\" Long-barrel 8mm Light Cannon";
 
 // WAN Industries
 WAN_TAG_MA75B                    = "WAN MA-75B 7.76mm Battle Rifle";
@@ -327,8 +349,8 @@ TAG_DUDROCKET                    = "Dud Rocket Grenade";
 // HDBulletLib
 TAG_420FREI                      = ".451 Frei Round";
 TAG_420FREI_BOX                  = ".451 Frei Box";
-TAG_069BORE                      = ".410 000 Buckshot Shell";
-TAG_069BORE_BOX                  = ".410 000 Buckshot Box";
+TAG_069BORE                      = ".066 Bore 000 Buckshot Shell";
+TAG_069BORE_BOX                  = ".066 Bore 000 Buckshot Box";
 TAG_500SW                        = ".500 S&W Round";
 TAG_500SWL                       = ".500 S&W Light Round";
 TAG_500SWH                       = ".500 S&W Heavy Round";
@@ -377,6 +399,15 @@ TAG_NAPALM_TANK                  = "Napalm Tank";
 // Peppergrinder
 PEPPER_TAG_NDM                   = "9x25mm Nail Driver Maximum Round";
 
+// Viridian Armoury
+TAG_BENTNAIL                     = "Bent Steel Nail";
+TAG_FRAGSHELL                    = "Fragmentation Shell";
+TAG_FRAGSHELLBRASS               = "Fragmentation Shell Brass";
+TAG_GASSHELL                     = "Chlorine Gas Shell";
+TAG_GASSHELLBRASS                = "Chlorine Gas Shell Brass";
+TAG_NAIL                         = "Steel Nail";
+TAG_NAILBOX                      = "Steel Nails Box";
+
 
 //-------------------------------------
 // Magazine Tags
@@ -393,6 +424,7 @@ TAG_BATTERY                      = "Cell Battery";
 // 1337Weps
 TAG_A12SHL                       = "AA-12 12ga Drum Magazine";
 TAG_A12SLU                       = "AA-12 12ga Slug Magazine";
+TAG_AJMMAG                       = "AJM .355 Masterball Magazine";
 TAG_COYMAG                       = "\"Wild Coyote\" .451 Frei Magazine";
 TAG_KL7MAG                       = "\"Killer7\" .500 S&W Magazine";
 TAG_SHAKMAG                      = "\"Brahmastra\" .500 S&W Magazine";
@@ -465,6 +497,12 @@ TAG_THOMPSON_DRUMMAG             = "Thompson 9x22mm Drum Magazine";
 TAG_THOMPSON_45ACPDRUMMAG        = "Thompson .45 ACP Drum Magazine";
 TAG_THOMPSON_45ACPBOXMAG         = "Thompson .45 ACP Magazine";
 
+// Viridian Armoury
+QUEENMAG_TAG                     = ".066 Bore Tube Magazine";
+TAG_E54MAG                       = "E54 Magazine";
+TAG_NAILMAG                      = "Nailgun Drum Magazine";
+TAG_NAILPISMAG                   = "Nail Pistol Magazine";
+
 // WAN Industries
 WAN_TAG_MA75BCLIP                = "WAN MA-75B 7.76mm Magazine";
 WAN_TAG_MA75BPACK                = "WAN MA-75B 20mm Grenade Magazine";
@@ -489,6 +527,10 @@ TAG_HALFPACK                     = "UAC Standard Infantry Rucksack";
 TAG_AMMOPOUCH                    = "UAC Standard Infantry Ammo Pouch";
 TAG_ASSAULTPACK                  = "UAC Specialist Lightweight Backpack";
 
+// Viridian Armoury
+TAG_BBAG                         = "UAC Specialist Bombardier Bag";
+TAG_FANNY                        = "Belt Pouch";
+
 
 //-------------------------------------
 // Utility Item Tags
@@ -506,6 +548,15 @@ TAG_DOORBUSTER                   = "UAC Specialist Doorbuster";
 TAG_IEDKIT                       = "I.E.D. Kit";
 TAG_JETPACK                      = "UAC Specialist Jetpack";
 TAG_LADDER                       = "UAC Portable Ladder";
+
+// 1337Weps
+ATT_DISMBL_KITTAG                = "Modification Removal Kit";
+ATT_PARTS_KITTAG                 = "Miscellaneous Parts Kit";
+ATT_REFLEX_KITTAG                = "Reflex Sight Kit";
+ATT_SCOPE_KITTAG                 = "Scope Kit";
+ATT_SEAR_KITTAG                  = "Select-fire modification Kit";
+ATT_SILNCR_KITTAG                = "Silencer/Barrel Kit";
+ATT_UBGL_KITTAG                  = "Underbarrel Launcher Kit";
 
 // AceCorp: Engineering Department
 TAG_ARMORPATCHKIT                = "UAC Specialist Armor Patch Kit";
@@ -532,6 +583,11 @@ TAG_REARWARDMIRROR               = "Hindsight Mirror";
 // Cross Pulse ThunderBuster
 TAG_XTK                          = "\"Thunder Buster\" Cross-Pulse Modification Kit";
 
+// Duke's Nukes
+TAG_HOLODUPE                     = "\"Holo-Dupe\" Prototype Hologram Emitter";
+TAG_HOLODUPE_CONTROLLER          = "\"Holo-Dupe\" Controller";
+TAG_HOLODUPE_HOLOGRAM            = "Hologram";
+
 // Handcharge
 TAG_HANDCHARGE                   = "CRNK-M Battery Charger";
 
@@ -550,6 +606,12 @@ TAG_GYROSTABILIZER               = "UAC Specialist Gyroscopic Stabilizer";
 TAG_LLM                          = "UAC Standard Infantry Light/Laser Module";
 TAG_RESPIRATOR                   = "UAC Emergency Respirator";
 TAG_SLING                        = "Weapon Sling";
+
+// Viridian Armoury
+BABUSPRAY_TAG                    = "\"Babu-Begone\" Anti-Babuin Spray";
+TAG_BATDYNAMO                    = "\"Power Hog\" Battery Dynamo";
+TAG_SABRESHEATH                  = "Cavalry Sabre Sheath";
+TAG_SBADGE                       = "UAC Specialist Shield Badge";
 
 
 //-------------------------------------
@@ -584,6 +646,9 @@ PEPPER_TAG_THEBOX                = "Strange Device";
 // PB's Bangers & Mash
 TAG_MANCUBUSCANNON               = "Mancubus Arm Cannon";
 
+// Viridian Armoury
+TAG_SCYTHE                       = "Ominous Scythe";
+
 
 //-------------------------------------
 // Medical Item Tags
@@ -606,6 +671,9 @@ TAG_FIRSTAIDSPRAY                = "UAC Standard First Aid Spray";
 
 // Ugly as Sin
 TAG_2FCARTRIDGE                  = "UAC Standard \"Second Flesh\" Auto-Suture Cartridge";
+
+// Viridian Armoury
+TAG_BURNHEAL                     = "UAC Standard Burn Treatment Medical Spray";
 
 
 //-------------------------------------
@@ -640,7 +708,9 @@ PICKUP_CHAINSAW                  = "Picked up a Volt BEV-93 \"Eager Beaver\" cha
 PICKUP_PISTOL                    = "Picked up a Grokk 15 Pistol.";
 PICKUP_REVOLVER                  = "Picked up a Buger \"Deinonychus\" .355 Masterball Revolver.";
 PICKUP_SMG                       = "Picked up a MP-46 SMG.";
-PICKUP_HUNTER                    = "Picked up a DiFranco SPOS-E28 \"Hunter\" 12ga Pump-Action Shotgun.";
+PICKUP_HUNTER                    = "Picked up a Hastoff \"Hunter\" 12ga Pump-Action Shotgun.";
+// PICKUP_HUNTER_AUTO               = "  You notice some tool marks near the fire selector...";
+// PICKUP_HUNTER_EXPORT             = "  Where is the fire selector on this thing!?";
 PICKUP_SLAYER                    = "Picked up a Cavalry Arms SL-41 \"Slayer\" 12ga Double-Barreled Shotgun.";
 PICKUP_SEMIZM66                  = "Picked up a Volt ZM66 4.26mm Assault Rifle.";
 PICKUP_ZM66                      = "Picked up a Volt ZM66 4.26mm Assault Rifle.";
@@ -711,6 +781,13 @@ PICKUP_ALTIS                     = "Picked up an Altis \"Over-and-Under\" 12ga S
 
 // Cross Pulse ThunderBuster
 PICKUP_XTB                       = "Picked up a H&M Mk. XI \"Thunder Buster\" Polaric Charge Projector";
+
+// Duke's Nukes
+PICKUP_LASER_TRIPBOMB            = "Picked up a laser trip-bomb.";
+PICKUP_PIPEBOMB                  = "Picked up a pipe bomb.";
+PICKUP_PIPEBOMB_DEACTIVATE       = "Picked up (and deactivated) a pipe bomb.";
+PICKUP_PIPEBOMB_DETONATOR        = "Picked up a detonator.";
+PICKUP_RIPPER                    = "Picked up a Ripper Chaingun.";
 
 // Hexadoken's Legacy, Continued
 PICKUP_NSB                       = "Picked up a L&M Mk. IV \"Boss\" 7.76mm Bolt-Action Rifle.";
@@ -845,15 +922,15 @@ PICKUP_10MMPISTOL                = "Picked up a Volt N1911 \"Delta Elite\" 10mm 
 PICKUP_COLT1911                  = "Picked up a Duketha N1911 .45 ACP Pistol.";
 PICKUP_COMBATSHOTGUN             = "Picked up a Duketha N37 12ga Combat Shotgun.";
 PICKUP_DETECTIVESPECIAL          = "Picked up a Buger \"Detective Special\" .355 Masterball Snub-Nose Revolver.";
-PICKUP_DOOMEDHUNTER1             = "Picked up a DiFranco SPOS-E19 \"Hunter\" 12ga Pump-Action Shotgun.";
-PICKUP_DOOMEDHUNTER2             = "Picked up a DiFranco SPOS-E19 \"Hunter\" 12ga Pump-Action Shotgun. You notice some tool marks near the fire selector...";
-PICKUP_DOOMEDHUNTER3             = "Picked up a DiFranco SPOS-E19 \"Hunter\" 12ga Pump-Action Shotgun. Huh, no fire selector? Man, I hate pumping this thing!";
-PICKUP_DOOMEDHUNTER4             = "Picked up a DiFranco SPOS-E19 \"Hunter\" 12ga Pump-Action Shotgun. What force of nature created this cursed thing?";
-PICKUP_DUCKHUNT                  = "Picked up a DiFranco SPOS-D42 \"Hunter\" 20ga Pump-Action Shotgun.";
+PICKUP_DOOMEDHUNTER1             = "Picked up a Hastoff \"Hunter\" 12ga Pump-Action Shotgun.";
+PICKUP_DOOMEDHUNTER2             = "Picked up a Hastoff \"Hunter\" 12ga Pump-Action Shotgun. You notice some tool marks near the fire selector...";
+PICKUP_DOOMEDHUNTER3             = "Picked up a Hastoff \"Hunter\" 12ga Pump-Action Shotgun. Huh, no fire selector? Man, I hate pumping this thing!";
+PICKUP_DOOMEDHUNTER4             = "Picked up a Hastoff \"Hunter\" 12ga Pump-Action Shotgun. What force of nature created this cursed thing?";
+PICKUP_DUCKHUNT                  = "Picked up a Hastoff \"Duck Hunter\" 20ga Pump-Action Shotgun.";
 PICKUP_DYNAMITE                  = "Picked up a bundle of Dynamite.";
-PICKUP_EXPLOSIVEHUNTER1          = "Picked up a DiFranco SPOS-E44 \"Gatherer\" 12ga Pump-Action Shotgun.";
-PICKUP_EXPLOSIVEHUNTER2          = "Picked up a DiFranco SPOS-E44 \"Gatherer\" 12ga Pump-Action Shotgun. Where is the fire selector on this thing!?";
-PICKUP_EXPLOSIVEHUNTER3          = "Picked up a DiFranco SPOS-E44 \"Gatherer\" 12ga Pump-Action Shotgun. You notice some tool marks near the fire selector...";
+PICKUP_EXPLOSIVEHUNTER1          = "Picked up a Hastoff \"Gatherer\" 12ga Pump-Action Shotgun.";
+PICKUP_EXPLOSIVEHUNTER2          = "Picked up a Hastoff \"Gatherer\" 12ga Pump-Action Shotgun. Where is the fire selector on this thing!?";
+PICKUP_EXPLOSIVEHUNTER3          = "Picked up a Hastoff \"Gatherer\" 12ga Pump-Action Shotgun. You notice some tool marks near the fire selector...";
 PICKUP_FP45                      = "Picked up a FP-45 \"Liberator\" .45 ACP Pistol.";
 PICKUP_FRAGCANNON                = "Picked up a \"Frag Cannon\" Frag Grenade Launcher.";
 PICKUP_GOLDENSINGLEACTION        = "Picked up a Buger \"Golden Gun\" .45 Long Colt Single-Action Revolver.";
@@ -862,7 +939,7 @@ PICKUP_HACKEDZM66NORMAL          = "Picked up a Volt ZM66 4.26mm Assault Rifle. 
 PICKUP_HACKEDZM66SEMI            = "Picked up a Volt ZM66 4.26mm Assault Rifle. Something feels a bit off about it...";
 PICKUP_HUSHPUPPY                 = "Picked up a Suppressed Grokk 15 9x22mm Pistol.";
 PICKUP_HZMSEMI                   = "Picked up a Volt ZM66 4.26mm Assault Rifle. Something feels a bit off about it...";
-PICKUP_JUANPISTOL                = "Picked up a Mouletta \"Juan\" 9x22mm Horsehoe Pistol.";
+PICKUP_JUANPISTOL                = "Picked up a Mouletta \"Juan\" 9x22mm Horseshoe Pistol.";
 PICKUP_LESSLETHALHUNTER1         = "Picked up a Bernoulli M1053 12ga Pump-Action Shotgun.";
 PICKUP_LESSLETHALHUNTER2         = "Picked up a Bernoulli M1053 12ga Pump-Action Shotgun. Where is the fire selector on this thing!?";
 PICKUP_LESSLETHALHUNTER3         = "Picked up a Bernoulli M1053 12ga Pump-Action Shotgun. You notice some tool marks near the fire selector...";
@@ -882,7 +959,7 @@ PICKUP_TT33                      = "Picked up a TT-33 7.62mm Tokarev Pistol.";
 
 // RRRR Weapons
 PICKUP_BRONTOBUDDY               = "Picked up a Freeley Mk. VII \"Brontornis\" Ultralight Cannon. It's got a neat bolt rack!";
-PICKUP_KHLEB                     = "Picked up a DiFranco SPOS-E33 \"Khleb\" 12ga Pump-Action Shotgun.";
+PICKUP_KHLEB                     = "Picked up a Stuleg \"Khleb\" 4ga Pump-Action Shotgun.";
 PICKUP_REAPER                    = "Picked up a Satichon \"Reaper\" 12ga Automatic Combat Shotgun.";
 PICKUP_REAPER_GL                 = "Picked up a Satichon \"Reaper\" 12ga Automatic Combat Shotgun.";
 PICKUP_REAPER_ZM                 = "Picked up a Satichon \"Reaper\" 12ga Automatic Combat Shotgun.";
@@ -896,10 +973,23 @@ PICKUP_CLAYMORE_BOX              = "Picked up a box of claymore mines.";
 PICKUP_LANDMINE                  = "Picked up a land mine.";
 PICKUP_LANDMINE_BOX              = "Picked up a box of land mines.";
 PICKUP_LANDMINE_DEACTIVATE       = "Picked up (and deactivated) a land mine.";
-PICKUP_LASER_TRIPBOMB            = "Picked up a laser trip-bomb.";
-PICKUP_PIPEBOMB                  = "Picked up a pipe bomb.";
-PICKUP_PIPEBOMB_DEACTIVATE       = "Picked up (and deactivated) a pipe bomb.";
-PICKUP_PIPEBOMB_DETONATOR        = "Picked up a detonator.";
+PICKUP_SPAS12                    = "Picked up a DiFranco SPOS-12 12ga Pump-Action Shotgun.";
+
+// Viridian Armoury
+PICKUP_CLEAVER                   = "Picked up a meat cleaver.";
+PICKUP_CO2NADE                   = "Picked up a CO2 Fire Suppression Grenade.";
+PICKUP_DUMBO                     = "Picked up a \"Dumbo\" 20mm Grenade Launcher.";
+PICKUP_E54                       = "Picked up a E54 Reconnaissance Rifle.";
+PICKUP_HALBERT                   = "Picked up a Halbert.";
+PICKUP_NAILGUN                   = "Picked up a Nailgun.";
+PICKUP_NAILPISTOL                = "Picked up a Nail Pistol.";
+PICKUP_PARTISAN                  = "Picked up a Partisan.";
+PICKUP_PIPEWRENCH                = "Picked up a Pipe Wrench.";
+PICKUP_SABRE                     = "Picked up a Cavalry Sabre.";
+PICKUP_SATYA                     = "Picked up a \"Satya\" 8mm Light Cannon.";
+PICKUP_SCANNON                   = "Picked up a Portable Shell Cannon.";
+PICKUP_VASWANI                   = "Picked up a \"Vaswani\" 8mm Light Cannon.";
+PICKUP_VASWANI_DEFECT            = "Picked up a \"Vaswani\" 8mm Light Cannon.";
 
 // WAN Industries
 WAN_PICK_MA75B                   = "Picked up a WAN MA-75B 7.76mm Battle Rifle.";
@@ -990,8 +1080,8 @@ PICKUP_SLUGS                     = "Picked up some 12ga Slugs.";
 PICKUP_SLUGBOX                   = "Picked up a box of 12ga Slugs.";
 PICKUP_420FREI                   = "Picked up a .451 Frei round.";
 PICKUP_420FREIBOX                = "Picked up a box of .451 Frei rounds.";
-PICKUP_069BORE                   = "Picked up a .410 000 Buckshot Shell.";
-PICKUP_069BOREBOX                = "Picked up a box of .410 000 Buckshot Shells.";
+PICKUP_069BORE                   = "Picked up a .066 Bore 000 Buckshot Shell.";
+PICKUP_069BOREBOX                = "Picked up a box of .066 Bore 000 Buckshot Shells.";
 
 // PB's Bangers & Mash
 PICKUP_8MMEC                     = "Picked up an 8mm Electromagnetic Cartridge.";
@@ -1001,6 +1091,16 @@ PICKUP_NAPALM_TANK               = "Picked up a Napalm Tank.";
 // Peppergrinder
 PEPPER_PICKUP_NDM                = "Picked up a 9x25mm NDM round.";
 PEPPER_PICKUP_NDM_BOX            = "Picked up some 9x25mm NDM rounds.";
+
+// Viridian Armoury
+PICKUP_FRAGSHELL                 = "Picked up a fragmentation shell.";
+PICKUP_GASSHELL                  = "Picked up a chlorine gas shell.";
+PICKUP_FRAGSHELLBRASS            = "Picked up a fragmentation shell casing.";
+PICKUP_GASSHELLBRASS             = "Picked up a chlorine gas shell casing.";
+PICKUP_BENTNAIL                  = "Picked up a bent steel nail.";
+PICKUP_NAIL                      = "Picked up a steel nail.";
+PICKUP_NAILBUNCH                 = "Picked up some steel nails.";
+PICKUP_NAILBOX                   = "Picked up a box of steel nails.";
 
 //-------------------------------------
 // Magazine Pickup Messages
@@ -1027,6 +1127,14 @@ PICKUP_MAJESTICMAG_PREFIX        = "Picked up a ";
 PICKUP_MAJESTICMAG_SUFFIX        = ".";
 PICKUP_VIPERMAG_PREFIX           = "Picked up a ";
 PICKUP_VIPERMAG_SUFFIX           = ".";
+
+// Duke's Nukes
+PICKUP_HOLODUPE                  = "Picked up a Holo-Dupe.";
+PICKUP_LASER_TRIPBOMB            = "Picked up a Laser Trip-Bbomb.";
+PICKUP_PIPEBOMB                  = "Picked up a Pipe Bomb.";
+PICKUP_PIPEBOMB_DEACTIVATE       = "Picked up (and deactivated) a Pipe Bomb.";
+PICKUP_PIPEBOMB_DETONATOR        = "Picked up a Detonator.";
+PICKUP_RIPPER                    = "Picked up a Ripper 4.26mm Triple-Barreled Chaingun.";
 
 // Hexadoken's Legacy, Continued
 PICKUP_50OMGCLIP                 = "Picked up a .50 OMG Clip.";
@@ -1081,7 +1189,7 @@ PEPPER_PICKUP_ZM94_MAG           = "Picked up a ZM94 .50 OMG Magazine.";
 PICKUP_10MAG25                   = "Picked up a 10mm Sig-Cow Magazine.";
 PICKUP_10MAG8                    = "Picked up a 10mm N1911 \"Delta Elite\" Pistol Magazine.";
 PICKUP_CM7                       = "Picked up a .45 ACP N1911 Pistol Magazine.";
-PICKUP_JUANMAG                   = "Picked up a 9x22mm Pistol Magazine, but it's shaped like a horsehoe?";
+PICKUP_JUANMAG                   = "Picked up a 9x22mm Pistol Magazine, but it's shaped like a horseshoe?";
 PICKUP_MICROCELL                 = "Picked up a Micro-Cell Battery.";
 PICKUP_PPSH41MAG35               = "Picked up a PPSh-41 7.62mm Tokarev Magazine.";
 PICKUP_PPSH41MAG71               = "Picked up a PPSh-41 7.62mm Tokarev Drum Magazine.";
@@ -1093,6 +1201,13 @@ PICKUP_REAPER_DRUMMAG            = "Picked up a Reaper 12ga Drum Magazine.";
 PICKUP_THOMPSON_DRUMMAG          = "Picked up a Thompson 9x22mm Drum magazine.";
 PICKUP_THOMPSON_45ACPDRUMMAG     = "Picked up a Thompson .45 ACP Drum magazine.";
 PICKUP_THOMPSON_45ACPBOXMAG      = "Picked up a Thompson .45 ACP magazine.";
+
+// UZ's HDest Weapons
+
+// Viridian Armoury
+PICKUP_E54MAG                    = "Picked up a E54 Magazine.";
+PICKUP_NAILMAG                   = "Picked up a Nailgun drum magazine.";
+PICKUP_NAILPISMAG                = "Picked up a Nail Pistol magazine.";
 
 // WAN Industries
 WAN_PICK_MA75BCLIP               = "Picked up a MA-75B 7.76mm Magazine.";
@@ -1116,6 +1231,10 @@ PICKUP_HALFPACK                  = "Picked up a UAC Standard Infantry Rucksack."
 // Ugly as Sin
 PICKUP_AMMOPOUCH                 = "Picked up a UAC Standard Infantry Ammo Pouch.";
 PICKUP_ASSAULTPACK               = "Picked up a UAC Specialist Lightweight Backpack.";
+
+// Viridian Armoury
+PICKUP_BBAG                      = "Picked up a UAC Specialist Bombardier Bag.";
+PICKUP_FANNY                     = "Picked up a Belt Pouch.";
 
 //-------------------------------------
 // Utility Item Pickup Messages
@@ -1141,7 +1260,11 @@ PICKUP_SUPPLYBEACON              = "Picked up a UAC Standard Supply Beacon.";
 PICKUP_TELEPORTER                = "Picked up a UAC Specialist Portable Teleporter.";
 
 // Cross Pulse ThunderBuster
-PICKUP_XTK                       = "Picked up a "Thunder Buster" Cross-Pulse Modification Kit.";
+PICKUP_XTK                       = "Picked up a \"Thunder Buster\" Cross-Pulse Modification Kit.";
+
+// Duke's Nukes
+PICKUP_HOLODUPE                  = "Picked up a Holo-Dupe.";
+
 
 // Handcharge
 PICKUP_HANDCHARGE                = "Picked up a CRNK-M battery charger.";
@@ -1161,6 +1284,12 @@ PICKUP_GYROSTABILIZER            = "Picked up a UAC Specialist Gyroscopic Stabil
 PICKUP_LLM                       = "Picked up a combo laser/light module.";
 PICKUP_RESPIRATOR                = "Picked up a UAC Emergency Respirator.";
 PICKUP_SLING                     = "Picked up a weapon sling.";
+
+// Viridian Armoury
+BABUSPRAY_PICKUP                 = "Picked up a can of \"Babu-Begone\" Anti-Babuin Spray.";
+PICKUP_BATDYNAMO                 = "Picked up a \"Power Hog\" Battery Dynamo.";
+PICKUP_SABRESHEATH               = "Picked up a cavalry sabre sheath.";
+PICKUP_SBADGE                    = "Picked up a UAC Specialist Shield Badge.";
 
 
 //-------------------------------------
@@ -1189,6 +1318,18 @@ PICKUP_SOULCUBE_BASE             = "Picked up an ominous looking cube.";
 // Peppergrinder
 PEPPER_PICKUP_THEBOX             = "Picked up a strange device.";
 
+// Viridian Armoury
+PICKUP_SCYTHE                    = "Picked up an ominous looking scythe.";
+PICKUP_SCYTHE_FRESH1             = "  a shiver runs down your spine...";
+PICKUP_SCYTHE_FRESH2             = "  Is this thing breathing..?";
+PICKUP_SCYTHE_FRESH3             = "  I think i heard it whisper something...";
+PICKUP_SCYTHE_MASTER1            = "Welcome back, master.";
+PICKUP_SCYTHE_MASTER2            = "I have been awaiting your return, master.";
+PICKUP_SCYTHE_MASTER3            = "Greetings, master. We shall reap once again.";
+PICKUP_SCYTHE_NOMASTER1          = "Don't you dare touch me, you filth!";
+PICKUP_SCYTHE_NOMASTER2          = "No. Unhand me at once, you unworthy swine!";
+PICKUP_SCYTHE_NOMASTER3          = "  It just hissed at you...";
+
 //-------------------------------------
 // Medical Item Pickup Messages
 //-------------------------------------
@@ -1205,6 +1346,11 @@ PICKUP_FIRSTAIDSPRAY_EMPTY       = "Picked up an empty can of First Aid Spray.";
 PICKUP_FIELDMEDICKIT_FULL        = "Picked up a sealed Field Medical Kit";
 PICKUP_FIELDMEDICKIT_USED        = "Picked up an opened Field Medical Kit";
 PICKUP_FIELDMEDICKIT_EMPTY       = "Picked up an empty Field Medical Kit";
+
+// Viridian Armoury
+PICKUP_BURNHEAL_FULL             = "Picked up a bottle of Burn Treatment Medical Spray.";
+PICKUP_BURNHEAL_USED             = "Picked up a used bottle of Burn Treatment Medical Spray.";
+PICKUP_BURNHEAL_EMPTY            = "Picked up an empty bottle of Burn Treatment Medical Spray.";
 
 
 //-------------------------------------
@@ -1244,7 +1390,7 @@ TAG_500_HEAVY_BOX                = ".500 S&W Heavy Ammo Box";
 TAG_500_LIGHT_BOX                = ".500 S&W Light Ammo Box";
 TAG_762TOKAREV_BOX               = "7.62mm Tokarev Ammo Box";
 TAG_3006_BOX                     = ".30-06 Ammo Box";
-TAG_069_BOX                      = ".410 000 Buckshot Shell Box";
+TAG_069_BOX                      = ".066 Bore 000 Buckshot Shell Box";
 TAG_300SAVAGE_BOX                = ".300 Savage Ammo Box";
 TAG_420_BOX                      = ".451 Frei Ammo Box";
 TAG_FLARE_BOX                    = "12ga Flare Shell Box";
@@ -1280,7 +1426,7 @@ PICKUP_20MM_BOX                  = "Picked up a box of 20mm Grenades.";
 PICKUP_500_HEAVY_BOX             = "Picked up a box of .500 S&W Heavy rounds.";
 PICKUP_500_LIGHT_BOX             = "Picked up a box of .500 S&W Light rounds.";
 PICKUP_762TOKAREV_BOX            = "Picked up a box of 7.62mm Tokarev rounds.";
-PICKUP_069_BOX                   = "Picked up a box of .410 000 Buckshot shells.";
+PICKUP_069_BOX                   = "Picked up a box of .066 Bore 000 Buckshot shells.";
 PICKUP_3006_BOX                  = "Picked up a box of .30-06 rounds.";
 PICKUP_300SAVAGE_BOX             = "Picked up a box of .300 Savage rounds.";
 PICKUP_420_BOX                   = "Picked up a box of .451 Frei rounds.";

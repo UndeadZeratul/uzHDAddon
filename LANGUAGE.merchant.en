@@ -77,7 +77,7 @@ MERCH_CAT_MONGOOSE_WEAPON         = "\"Mongoose\" Weapons";
 MERCH_CAT_ROBOT                   = "Robots";
 
 MERCH_CAT_WEAPON_AUTORIFLE        = "Automatic Rifles";
-MERCH_CAT_WEAPON_BOSSRIFLE        = "Boss Rifles";
+MERCH_CAT_WEAPON_BOSSRIFLE        = "Bolt-Action Rifles";
 MERCH_CAT_WEAPON_CARBINE          = "Carbines";
 MERCH_CAT_WEAPON_DISPOSABLE       = "Disposables";
 MERCH_CAT_WEAPON_ENERGY           = "Energy Weapons";
@@ -90,6 +90,20 @@ MERCH_CAT_WEAPON_REVOLVER         = "Revolvers";
 MERCH_CAT_WEAPON_RIFLE            = "Rifles";
 MERCH_CAT_WEAPON_SHOTGUN          = "Shotguns";
 MERCH_CAT_WEAPON_SMG              = "SMGs";
+
+// -------------------
+// Merchant Tags
+// -------------------
+
+TAG_DAINA_MERCHANT                = "Daina";
+TAG_DRONE_MERCHANT                = "UAC Supply Drone";
+TAG_HOBO_MERCHANT                 = "A Brave Soul";
+TAG_KECLEON_MERCHANT              = "Kecleon";
+TAG_MORSHU_MERCHANT               = "Morshu";
+TAG_NARI_MERCHANT                 = "Nari";
+TAG_RE4_MERCHANT                  = "The Merchant";
+TAG_SPAMTON_MERCHANT              = "Spamton G. Spamton";
+TAG_SUCCUBUS_MERCHANT             = "Succubus";
 
 
 // -------------------
@@ -224,7 +238,7 @@ MERCH_FLAVOR_7MM                  = "You don't need to face your enemies if you 
 // 8mm Electromagnetic Cartridges
 MERCH_CAT_8MMEC                   = "$$MERCH_CAT_AMMO_RIFLE";
 MERCH_TAG_8MMEC                   = "$$TAG_8MMEC";
-MERCH_FLAVOR_8MMEC                = "Fuckin\" magnets, how do they work?";
+MERCH_FLAVOR_8MMEC                = "Fuckin' magnets, how do they work?";
 
 // 9mm
 MERCH_CAT_9MM                     = "$$MERCH_CAT_AMMO_HANDGUN";
@@ -276,10 +290,20 @@ MERCH_CAT_XSHELL                  = "$$MERCH_CAT_AMMO_SHOTGUN";
 MERCH_TAG_XSHELL                  = "$$TAG_EXPLOSIVE_SHELL_BOX";
 MERCH_FLAVOR_XSHELL               = "You wanna stay alive? Buy these from me.";
 
+// Frag Shell
+MERCH_CAT_FRAGSHL                 = "VIRID Inc.";
+MERCH_TAG_FRAGSHL                 = "$$TAG_FRAGSHELL";
+MERCH_FLAVOR_FRAGSHL              = "You may want some cover when using this...";
+
 // Fuel Tank
 MERCH_CAT_GASTANK                 = "$$MERCH_CAT_AMMO_MISC";
 MERCH_TAG_GASTANK                 = "$$TAG_GASTANK";
 MERCH_FLAVOR_GASTANK              = "Fire up the BBQ!";
+
+// Gas Shell
+MERCH_CAT_GASSHL                  = "VIRID Inc.";
+MERCH_TAG_GASSHL                  = "$$TAG_GASSHELL";
+MERCH_FLAVOR_GASSHL               = "Careful... The gas sticks around for longer than it seems.";
 
 // H.E.A.T. Rocket
 MERCH_CAT_HEATROCKET              = "$$MERCH_CAT_AMMO_EXPLOSIVE";
@@ -300,6 +324,11 @@ MERCH_FLAVOR_LLSHELL              = "I have no idea why anyone would want these,
 MERCH_CAT_MICROCELL               = "$$MERCH_CAT_AMMO_MISC";
 MERCH_TAG_MICROCELL               = "$$TAG_MICROCELL";
 MERCH_FLAVOR_MICROCELL            = "For micro-zaps.";
+
+// Nails
+MERCH_CAT_NAILS                   = "VIRID Inc.";
+MERCH_TAG_NAILS                   = "Steel Nails";
+MERCH_FLAVOR_NAILS                = "Perfect for turning monsters into modern art.";
 
 // Napalm Tank
 MERCH_CAT_NAPALMTANK              = "$$MERCH_CAT_AMMO_MISC";
@@ -406,6 +435,11 @@ MERCH_CAT_RIOTSHIELD              = "$$MERCH_CAT_ARMOR_MISC";
 MERCH_TAG_RIOTSHIELD              = "Riot Shield";
 MERCH_FLAVOR_RIOTSHIELD           = "Lookin' to quell some insurrection?";
 
+// Shield Badge
+MERCH_CAT_SBADGE                  = "$$MERCH_CAT_ARMOR_MISC";
+MERCH_TAG_SBADGE                  = "$$TAG_SADGE";
+MERCH_FLAVOR_SBADGE               = "Blink at the wrong time and it's gone.";
+
 // Sneaking Suit
 MERCH_CAT_SNEAKINGSUIT            = "$$MERCH_CAT_ARMOR_BODY";
 MERCH_TAG_SNEAKINGSUIT            = "WAN Sneaking Suit";
@@ -425,6 +459,11 @@ MERCH_FLAVOR_BLUEPOTION           = "Not sure what this stuff is, can't quite pi
 MERCH_CAT_BLUESPHERE              = "$$MERCH_CAT_ARTIFACT";
 MERCH_TAG_BLUESPHERE              = "Strange Blue Orb";
 MERCH_FLAVOR_BLUESPHERE           = "Careful, this thing feels like it wants to be absorbed.";
+
+// Blue Sphere
+MERCH_CAT_BLURSPHERE              = "$$MERCH_CAT_ARTIFACT";
+MERCH_TAG_BLURSPHERE              = "$$TAG_BLURSPHERE";
+MERCH_FLAVOR_BLURSPHERE           = "I swear it knocked my coffee over.";
 
 // Cacodemon Plush Doll (Radtech)
 MERCH_CAT_CACOPLUSH               = "$$MERCH_CAT_ARTIFACT";
@@ -540,6 +579,41 @@ MERCH_FLAVOR_RAWSTEEL             = "Tore this one off a Spider demon!";
 MERCH_CAT_URL                     = "$$MERCH_CAT_CRAFT_DEVICE";
 MERCH_TAG_URL                     = "$$TAG_UNIVERSAL_RELOADER";
 MERCH_FLAVOR_URL                  = "I have no idea why you'd spend this much cash on this.";
+
+// Scope Attachment
+MERCH_CAT_ATTACH_SCOPE            = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_SCOPE            = "$$ATT_SCOPE_KITTAG";
+MERCH_FLAVOR_ATTACH_SCOPE         = "";
+
+// Silencer Attachment
+MERCH_CAT_ATTACH_SILENCER         = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_SILENCER         = "$$ATT_SILNCR_KITTAG";
+MERCH_FLAVOR_ATTACH_SILENCER      = "";
+
+// Underbarrel Launcher Attachment
+MERCH_CAT_ATTACH_UBGL             = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_UBGL             = "$$ATT_UBGL_KITTAG";
+MERCH_FLAVOR_ATTACH_UBGL          = "";
+
+// Attachment Parts
+MERCH_CAT_ATTACH_PARTS            = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_PARTS            = "$$ATT_PARTS_KITTAG";
+MERCH_FLAVOR_ATTACH_PARTS         = "";
+
+// Reflex Sight Attachment
+MERCH_CAT_ATTACH_REFLEX           = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_REFLEX           = "$$ATT_REFLEX_KITTAG";
+MERCH_FLAVOR_ATTACH_REFLEX        = "";
+
+// Select-Fire Attachment
+MERCH_CAT_ATTACH_SEAR             = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_SEAR             = "$$ATT_SEAR_KITTAG";
+MERCH_FLAVOR_ATTACH_SEAR          = "";
+
+// Attachment Disassembly Kit
+MERCH_CAT_ATTACH_DISASSEMBLY      = "$$MERCH_CAT_CRAFT_DEVICE";
+MERCH_TAG_ATTACH_DISASSEMBLY      = "$$ATT_DISMBL_KITTAG";
+MERCH_FLAVOR_ATTACH_DISASSEMBLY   = "";
 
 
 // -------------------
@@ -679,6 +753,11 @@ MERCH_CAT_7MMRELOADER             = "$$MERCH_CAT_ITEM_AMMOCONVERT";
 MERCH_TAG_7MMRELOADER             = "$$TAG_RELOADER";
 MERCH_FLAVOR_7MMRELOADER          = "BRBRBRBRBRBRBRBR *clack*";
 
+// Nail Reloaders
+MERCH_CAT_NAILFIX                 = "VIRID Inc.";
+MERCH_TAG_NAILFIX                 = "Nail Repair Device";
+MERCH_FLAVOR_NAILFIX              = "Straightens your bent steel nails, so you don't have to support the ammo merchant! Screw that one!";
+
 // Adhesive
 MERCH_CAT_ADHESIVE                = "$$MERCH_CAT_ITEM_MEDICAL";
 MERCH_TAG_ADHESIVE                = "Velvet Adhesive";
@@ -709,10 +788,20 @@ MERCH_CAT_ASSAULTPACK             = "$$MERCH_CAT_ITEM_STORAGE";
 MERCH_TAG_ASSAULTPACK             = "$$TAG_ASSAULTPACK";
 MERCH_FLAVOR_ASSAULTPACK          = "May or may not contain anything useful inside.";
 
+// Babuin Spray
+MERCH_CAT_BABUSPRAY               = "$$MERCH_CAT_ITEM_EQUIPMENT";
+MERCH_TAG_BABUSPRAY               = "$$BABUSPRAY_TAG";
+MERCH_FLAVOR_BABUSPRAY            = "Dump the whole can into a Babuin to make it violently explode. It's a feature.";
+
 // Backpack
 MERCH_CAT_BACKPACK                = "$$MERCH_CAT_ITEM_STORAGE";
 MERCH_TAG_BACKPACK                = "$$TAG_BACKPACK";
 MERCH_FLAVOR_BACKPACK             = "May or may not contain anything useful inside.";
+
+// Battery Dynamo
+MERCH_CAT_BATDYNAMO               = "$$MERCH_CAT_ITEM_EQUIPMENT";
+MERCH_TAG_BATDYNAMO               = "$$TAG_BATDYNAMO";
+MERCH_FLAVOR_BATDYNAMO            = "Your arms will hate you, but that's the price of free energy!";
 
 // Berserk Pack
 MERCH_CAT_BERSERK                 = "$$MERCH_CAT_ITEM_MEDICAL";
@@ -729,10 +818,20 @@ MERCH_CAT_BLOODBAG                = "$$MERCH_CAT_ITEM_MEDICAL";
 MERCH_TAG_BLOODBAG                = "$$TAG_BLOODPACK";
 MERCH_FLAVOR_BLOODBAG             = "'Tis but a scratch.";
 
+// Bombardier Bag
+MERCH_CAT_BBAG                    = "$$MERCH_CAT_ITEM_STORAGE";
+MERCH_TAG_BBAG                    = "$$TAG_BBAG";
+MERCH_FLAVOR_BBAG                 = "Pro Tip: Don't use this thing to pack luggage for your next flight.";
+
 // Booster Jets
 MERCH_CAT_BOOSTERJETS             = "$$MERCH_CAT_ITEM_EQUIPMENT";
 MERCH_TAG_BOOSTERJETS             = "$$TAG_BOOSTERJETS";
 MERCH_FLAVOR_BOOSTERJETS          = "Wheeeeeeeeeeeee!";
+
+// Burn Heal
+MERCH_CAT_BURNHEAL                = "$$MERCH_CAT_ITEM_MEDICAL";
+MERCH_TAG_BURNHEAL                = "$$TAG_BURNHEAL";
+MERCH_FLAVOR_BURNHEAL             = "Who would've thought that Imps can learn Will-o-wisp!";
 
 // Cross-Pulse Thunder Buster Modification Kit
 MERCH_CAT_CROSSPULSEMODKIT        = "$$MERCH_CAT_ITEM_EQUIPMENT";
@@ -748,6 +847,11 @@ MERCH_FLAVOR_DSD                  = "This item is out of this world!";
 MERCH_CAT_ECTD                    = "$$MERCH_CAT_ITEM_EQUIPMENT";
 MERCH_TAG_ECTD                    = "UAC Specialist E.C.T. Device";
 MERCH_FLAVOR_ECTD                 = "Be careful you don't get caught in a wall, who knows where you'll end up!";
+
+// Fanny Pack
+MERCH_CAT_FANNY                   = "$$MERCH_CAT_ITEM_STORAGE";
+MERCH_TAG_FANNY                   = "$$TAG_FANNY";
+MERCH_FLAVOR_FANNY                = "For the moments where you're just too heavy to carry those 4 extra mags.";
 
 // Fanny Pack
 MERCH_CAT_FANNYPACK               = "$$MERCH_CAT_ITEM_STORAGE";
@@ -823,6 +927,11 @@ MERCH_FLAVOR_HALFPACK             = "May or may not contain anything useful insi
 MERCH_CAT_HANDCHARGE              = "$$MERCH_CAT_ITEM_EQUIPMENT";
 MERCH_TAG_HANDCHARGE              = "$$TAG_HANDCHARGE";
 MERCH_FLAVOR_HANDCHARGE           = "A compact and useful charger powered by your own hands.";
+
+// Holo-Dupe
+MERCH_CAT_HOLODUPE                = "$$MERCH_CAT_ITEM_EQUIPMENT";
+MERCH_TAG_HOLODUPE                = "$$TAG_HOLODUPE";
+MERCH_FLAVOR_HOLODUPE             = "Now you get to kick back and chew bubblegum!";
 
 // HUD Helmet
 MERCH_CAT_HHELMET                 = "$$MERCH_CAT_ARMOR_HEAD";
@@ -944,7 +1053,7 @@ MERCH_CAT_ROCKETASSEMBLER         = "$$MERCH_CAT_ITEM_EQUIPMENT";
 MERCH_TAG_ROCKETASSEMBLER         = "Rocket Assembler";
 MERCH_FLAVOR_ROCKETASSEMBLER      = "Warning: Do not try at home.";
 
-//Sabre Sheath
+// Sabre Sheath
 MERCH_CAT_SABRESHEATH             = "$$MERCH_CAT_ITEM_EQUIPMENT";
 MERCH_TAG_SABRESHEATH             = "Cavalry Sabre Sheath";
 MERCH_FLAVOR_SABRESHEATH          = "Um..you do have the sword already, right?";
@@ -1059,14 +1168,19 @@ MERCH_CAT_DEVINCENZIAMAG          = "$$MERCH_CAT_MAG_RIFLE";
 MERCH_TAG_DEVINCENZIAMAG          = "$$TAG_DEVINCENZIA_MAG";
 MERCH_FLAVOR_DEVINCENZIAMAG       = "";
 
-// ATC KElenken Mag
+// ATC Kelenken Mag
 MERCH_CAT_KELENKENMAG             = "$$MERCH_CAT_MAG_HEAVY";
 MERCH_TAG_KELENKENMAG             = "$$TAG_35MM_BELTBOX";
 MERCH_FLAVOR_KELENKENMAG          = "";
 
+// AJM Mag
+MERCH_CAT_AJMMAG                  = "$$MERCH_CAT_MAG_HANDGUN";
+MERCH_TAG_AJMMAG                  = "$$TAG_AJMMAG";
+MERCH_FLAVOR_AJMMAG               = "";
+
 // Auto5 Slug Speedloader
 MERCH_CAT_AUTO5MAG                = "$$MERCH_CAT_MAG_CLIP";
-MERCH_TAG_AUTO5MAG                = "12ga Slug Speed Loader";
+MERCH_TAG_AUTO5MAG                = "$$TAG_SLUSPED";
 MERCH_FLAVOR_AUTO5MAG             = "";
 
 // Automag Mag
@@ -1096,7 +1210,7 @@ MERCH_FLAVOR_COLT1911MAG          = "";
 
 // Colt .355 Mag
 MERCH_CAT_355SMGMAG               = "$$MERCH_CAT_MAG_SMG";
-MERCH_TAG_355SMGMAG               = "\"Commando\" .355 Masterball Magazine";
+MERCH_TAG_355SMGMAG               = "$$TAG_COLTCOMMANDOMAG";
 MERCH_FLAVOR_355SMGMAG            = "";
 
 // Coyote Mag
@@ -1108,6 +1222,11 @@ MERCH_FLAVOR_COYOTEMAG            = "";
 MERCH_CAT_DEAGLEMAG               = "$$MERCH_CAT_MAG_HANDGUN";
 MERCH_TAG_DEAGLEMAG               = "$$TAG_DEAGLEMAG";
 MERCH_FLAVOR_DEAGLEMAG            = "";
+
+// E54 Mags
+MERCH_CAT_E54MAG                  = "VIRID Inc.";
+MERCH_TAG_E54MAG                  = "E54 Magazine";
+MERCH_FLAVOR_E54MAG               = "";
 
 // FNFAL Mag
 MERCH_CAT_FNFALMAG                = "$$MERCH_CAT_MAG_RIFLE";
@@ -1136,7 +1255,7 @@ MERCH_FLAVOR_JUANMAG              = "";
 
 // Killer7 Mag
 MERCH_CAT_KILLER7MAG              = "$$MERCH_CAT_MAG_HANDGUN";
-MERCH_TAG_KILLER7MAG              = "Killer7 .500 S&W Magazine";
+MERCH_TAG_KILLER7MAG              = "$$TAG_KL7MAG";
 MERCH_FLAVOR_KILLER7MAG           = "";
 
 // M1 Garand
@@ -1179,6 +1298,16 @@ MERCH_CAT_MBRMAGLIGHT             = "$$MERCH_CAT_MAG_RIFLE";
 MERCH_TAG_MBRMAGLIGHT             = "$$TAG_MBRMAGLIGHT";
 MERCH_FLAVOR_MBRMAGLIGHT          = "";
 
+// Nailgun Mags
+MERCH_CAT_NLGMAG                  = "VIRID Inc.";
+MERCH_TAG_NLGMAG                  = "$$TAG_NAILMAG";
+MERCH_FLAVOR_NLGMAG               = "";
+
+// Nail pistol Mags
+MERCH_CAT_NLPMAG                  = "VIRID Inc.";
+MERCH_TAG_NLPMAG                  = "$$TAG_NAILPISMAG";
+MERCH_FLAVOR_NLPMAG               = "";
+
 // Nyx Mag
 MERCH_CAT_NYXMAG                  = "$$MERCH_CAT_MAG_HANDGUN";
 MERCH_TAG_NYXMAG                  = "$$TAG_NYXMAG";
@@ -1209,6 +1338,11 @@ MERCH_CAT_PSG1MAG                 = "$$MERCH_CAT_MAG_RIFLE";
 MERCH_TAG_PSG1MAG                 = "$$TAG_PSG1_MAG";
 MERCH_FLAVOR_PSG1MAG              = "";
 
+// Queen Scattergun Mag
+MERCH_CAT_QUEENMAG                = "VIRID Inc.";
+MERCH_TAG_QUEENMAG                = "$$QUEENMAG_TAG";
+MERCH_FLAVOR_QUEENMAG             = "";
+
 // Reaper Drum Mag
 MERCH_CAT_REAPERMAGD20            = "$$MERCH_CAT_MAG_SHOTGUN";
 MERCH_TAG_REAPERMAGD20            = "$$TAG_REAPER_DRUMMAG";
@@ -1226,7 +1360,7 @@ MERCH_FLAVOR_RUGER1022MAG         = "";
 
 // SHAK12 Mag
 MERCH_CAT_SHAK12MAG               = "$$MERCH_CAT_MAG_RIFLE";
-MERCH_TAG_SHAK12MAG               = "Brahmastra-500 .500 S&W Magazine";
+MERCH_TAG_SHAK12MAG               = "$$TAG_SHAKMAG";
 MERCH_FLAVOR_SHAK12MAG            = "";
 
 // Sig-Cow Mag
@@ -1246,7 +1380,7 @@ MERCH_FLAVOR_SIX12MAGSLUG         = "";
 
 // Steyr ACR Mag
 MERCH_CAT_STEYRMAG                = "$$MERCH_CAT_MAG_RIFLE";
-MERCH_TAG_STAYRMAG                = "$$TAG_STEYR_MAG";
+MERCH_TAG_STEYRMAG                = "$$TAG_STEYR_MAG";
 MERCH_FLAVOR_STEYRMAG             = "";
 
 // Thompson 9mm Drum Mag
@@ -1326,7 +1460,7 @@ MERCH_FLAVOR_ROOMBA               = "Stop breaking your back trying to pick up b
 
 // 10mm Pistol
 MERCH_CAT_10MMPISTOL              = "$$MERCH_CAT_WEAPON_HANDGUN";
-MERCH_TAG_10MMPISTOL              = "Volt N1911 \"Delta Elite\" 10mm Pistol";
+MERCH_TAG_10MMPISTOL              = "$$TAG_10PIS";
 MERCH_FLAVOR_10MMPISTOL           = "Hope your wrists can handle the recoil.";
 
 // Altis O/U Shotgun
@@ -1351,18 +1485,23 @@ MERCH_FLAVOR_KELENKEN             = "The chances of being surrounded by ten Cybe
 
 // ATCM-35
 MERCH_CAT_ATCM35                  = "$$MERCH_CAT_WEAPON_DISPOSABLE";
-MERCH_TAG_ATCM35                  = "ATCM-35 Tracking Cluster Missile Launcher";
+MERCH_TAG_ATCM35                  = "$$TAG_CGM25";
 MERCH_FLAVOR_ATCM35               = "The operator casualty rate for these are... well, I'll leave it to imagination.";
+
+// AJM
+MERCH_CAT_AJM                     = "$$MERCH_CAT_WEAPON_REVOLVER";
+MERCH_TAG_AJM                     = "$$TAG_AJM";
+MERCH_FLAVOR_AJM                  = "$$LEETFLAVOR_AUROCHS";
 
 // Aurochs
 MERCH_CAT_AUROCHS                 = "$$MERCH_CAT_WEAPON_REVOLVER";
 MERCH_TAG_AUROCHS                 = "$$PEPPER_TAG_AUROCHS";
-MERCH_FLAVOR_AUROCHS              = "I love to reload during a battle.";
+MERCH_FLAVOR_AUROCHS              = "$$LEETFLAVOR_AUROCHS";
 
 // Auto5
 MERCH_CAT_AUTO5                   = "$$MERCH_CAT_WEAPON_RIFLE";
 MERCH_TAG_AUTO5                   = "$$PEPPER_TAG_AUTO5";
-MERCH_FLAVOR_AUTO5                = "Old but gold.";
+MERCH_FLAVOR_AUTO5                = "$$LEETFLAVOR_AUTO5";
 
 // Automag
 MERCH_CAT_AUTOMAG                 = "$$MERCH_CAT_WEAPON_HANDGUN";
@@ -1447,7 +1586,7 @@ MERCH_FLAVOR_BOXCANNON            = "HALT!";
 // BPX
 MERCH_CAT_BPX                     = "$$MERCH_CAT_WEAPON_CARBINE";
 MERCH_TAG_BPX                     = "$$PEPPER_TAG_BPX";
-MERCH_FLAVOR_BPX                  = "The standard-issue handgun after a complete makeover.";
+MERCH_FLAVOR_BPX                  = "$$LEETFLAVOR_BPX";
 
 // Brontornis
 MERCH_CAT_BRONTO                  = "$$MERCH_CAT_WEAPON_HEAVY";
@@ -1469,6 +1608,11 @@ MERCH_CAT_CHAINSAW                = "$$MERCH_CAT_WEAPON_MELEE";
 MERCH_TAG_CHAINSAW                = "$$TAG_CHAINSAW";
 MERCH_FLAVOR_CHAINSAW             = "VRRRRRRRRRRRRRR!";
 
+// Cleaver
+MERCH_CAT_CLEAVER                 = "$$MERCH_CAT_WEAPON_MELEE";
+MERCH_TAG_CLEAVER                 = "$$TAG_CLEAVER";
+MERCH_FLAVOR_CLEAVER              = "Ah, fresh meat!";
+
 // Colt .355
 MERCH_CAT_355SMG                  = "$$MERCH_CAT_WEAPON_SMG";
 MERCH_TAG_355SMG                  = "$$TAG_COLTCOMMANDO";
@@ -1489,15 +1633,25 @@ MERCH_CAT_COMBATSHOTGUN           = "$$MERCH_CAT_WEAPON_SHOTGUN";
 MERCH_TAG_COMBATSHOTGUN           = "$$TAG_COMBATSHOTGUN";
 MERCH_FLAVOR_COMBATSHOTGUN        = "Hail to the king, baby!";
 
+// Concussive Blast Transmitter
+MERCH_CAT_CBT                     = "$$MERCH_CAT_WEAPON_SHOTGUN";
+MERCH_TAG_CBT                     = "$$TAG_CBT";
+MERCH_FLAVOR_CBT                  = "$$LEETFLAVOR_CBT";
+
 // Coyote
 MERCH_CAT_COYOTE                  = "$$MERCH_CAT_WEAPON_HANDGUN";
 MERCH_TAG_COYOTE                  = "$$PEPPER_TAG_COYOTE";
-MERCH_FLAVOR_COYOTE               = "";
+MERCH_FLAVOR_COYOTE               = "$$LEETFLAVOR_COYOTE";
 
 // Cross-Pulse Thunder Buster Modification Kit
 MERCH_CAT_CROSSPULSETB            = "$$MERCH_CAT_WEAPON_ENERGY";
 MERCH_TAG_CROSSPULSETB            = "$$TAG_XTB";
 MERCH_FLAVOR_CROSSPULSETB         = "Za-BOOM!";
+
+// Deliverer Quad Shotgun
+MERCH_CAT_DELIVERER               = "$$MERCH_CAT_WEAPON_SHOTGUN";
+MERCH_TAG_DELIVERER               = "$$TAG_QUADSHOT";
+MERCH_FLAVOR_DELIVERER            = "$$LEETFLAVOR_QUD";
 
 // Desert Eagle Mk.XIX
 MERCH_CAT_DEAGLE                  = "$$MERCH_CAT_WEAPON_HANDGUN";
@@ -1512,7 +1666,7 @@ MERCH_FLAVOR_D93                  = "Melting demons like it's 1993!";
 // DMR
 MERCH_CAT_DMR                     = "$$MERCH_CAT_WEAPON_RIFLE";
 MERCH_TAG_DMR                     = "$$PEPPER_TAG_DMR";
-MERCH_FLAVOR_DMR                  = "Shoot through that marine's visor from 200 meters away. If it doesn't misfeed.";
+MERCH_FLAVOR_DMR                  = "$$LEETFLAVOR_DMR";
 
 // Doomed Hunter
 MERCH_CAT_DOOMHUNTER              = "$$MERCH_CAT_WEAPON_SHOTGUN";
@@ -1523,6 +1677,16 @@ MERCH_FLAVOR_DOOMHUNTER           = "I have a feeling you won't be using this fo
 MERCH_CAT_DUCKHUNTER              = "$$MERCH_CAT_WEAPON_SHOTGUN";
 MERCH_TAG_DUCKHUNTER              = "$$TAG_DUCKHUNT";
 MERCH_FLAVOR_DUCKHUNTER           = "Mind the retriever.";
+
+// Dumbo
+MERCH_CAT_DUMBO                   = "VIRID Inc.";
+MERCH_TAG_DUMBO                   = "$$TAG_DUMBO";
+MERCH_FLAVOR_DUMBO                = "It was almost called \"Benjamin\" instead.";
+
+// E54
+MERCH_CAT_E54                     = "VIRID Inc.";
+MERCH_TAG_E54                     = "$$TAG_E54";
+MERCH_FLAVOR_E54                  = "Beepoo-Beepoo!";
 
 // Explosive Hunter
 MERCH_CAT_XHUNTER                 = "$$MERCH_CAT_WEAPON_SHOTGUN";
@@ -1624,6 +1788,11 @@ MERCH_CAT_HZM                     = "$$MERCH_CAT_WEAPON_AUTORIFLE";
 MERCH_TAG_HZM                     = "$$TAG_HACKEDZM";
 MERCH_FLAVOR_HZM                  = "Yep, totally legitimate. Just don't show it to Volt, eh?";
 
+// Halbert
+MERCH_CAT_HALBERT                 = "$$MERCH_CAT_WEAPON_MELEE";
+MERCH_TAG_HALBERT                 = "$$TAG_HALBERT";
+MERCH_FLAVOR_HALBERT              = "Lets you hook stuff that's just out of arm's reach and gives you +20 Aura.";
+
 // Hammerhead
 MERCH_CAT_HAMMERHEAD              = "$$MERCH_CAT_WEAPON_ENERGY";
 MERCH_TAG_HAMMERHEAD              = "$$TAG_HAMMERHEAD";
@@ -1677,7 +1846,7 @@ MERCH_FLAVOR_KHLEB                = "It's Khlebberin' time!";
 // Killer7
 MERCH_CAT_KILLER7                 = "$$MERCH_CAT_WEAPON_HANDGUN";
 MERCH_TAG_KILLER7                 = "$$PEPPER_TAG_KILLER7";
-MERCH_FLAVOR_KILLER7              = "";
+MERCH_FLAVOR_KILLER7              = "$$LEETFLAVOR_KIL7";
 
 // Less-Lethal Shotgun
 MERCH_CAT_LLHUNTER                = "$$MERCH_CAT_WEAPON_SHOTGUN";
@@ -1779,10 +1948,20 @@ MERCH_CAT_MUSKET                  = "$$MERCH_CAT_WEAPON_RIFLE";
 MERCH_TAG_MUSKET                  = "Musket";
 MERCH_FLAVOR_MUSKET               = "Do demons even have whites in their eyes?";
 
+// Nailgun
+MERCH_CAT_NLG                     = "VIRID Inc.";
+MERCH_TAG_NLG                     = "$$TAG_NAILGUN";
+MERCH_FLAVOR_NLG                  = "Don't use it to build a house. Worst mistake of my life.";
+
+// Nail pistol
+MERCH_CAT_NAILPIS                 = "VIRID Inc.";
+MERCH_TAG_NAILPIS                 = "$$TAG_NAILPISTOL";
+MERCH_FLAVOR_NAILPIS              = "This one's using air to shoot nails. Y'know, like a normal nail gun.";
+
 // No-Scope Boss
 MERCH_CAT_NSB                     = "$$MERCH_CAT_WEAPON_BOSSRIFLE";
 MERCH_TAG_NSB                     = "$$TAG_NSB";
-MERCH_FLAVOR_NSB                  = "Who needs a scope when you've got a BOLT-ACTION!";
+MERCH_FLAVOR_NSB                  = "$$LEETFLAVOR_NSB";
 
 // NS3-Cr.Kt
 MERCH_CAT_NCT                     = "$$MERCH_CAT_WEAPON_ENERGY";
@@ -1819,10 +1998,20 @@ MERCH_CAT_P90PRINCESS             = "$$MERCH_CAT_WEAPON_SMG";
 MERCH_TAG_P90PRINCESS             = "L&M BreakerTek \"Red Crown\" P90 9x25mm NDM PDW";
 MERCH_FLAVOR_P90PRINCESS          = "Perfect for rapid-fire exsanguination. And parties.";
 
+// Partisan
+MERCH_CAT_PARTISAN                = "$$MERCH_CAT_WEAPON_MELEE";
+MERCH_TAG_PARTISAN                = "$$TAG_PARTISAN";
+MERCH_FLAVOR_PARTISAN             = "Personal space enforcement tool. You'll never know what kind diseases these guys carry...";
+
 // PD-42
 MERCH_CAT_PD42                    = "$$MERCH_CAT_WEAPON_SMG";
 MERCH_TAG_PD42                    = "$$TAG_PD42";
 MERCH_FLAVOR_PD42                 = "Silent and deadlier.";
+
+// Pipe Wrench
+MERCH_CAT_PWRENCH                 = "$$MERCH_CAT_WEAPON_MELEE";
+MERCH_TAG_PWRENCH                 = "$$TAG_PIPEWRENCH";
+MERCH_FLAVOR_PWRENCH              = "Bap!";
 
 // Pistol
 MERCH_CAT_PISTOL                  = "$$MERCH_CAT_WEAPON_HANDGUN";
@@ -1854,6 +2043,11 @@ MERCH_CAT_PSG1                    = "$$MERCH_CAT_WEAPON_RIFLE";
 MERCH_TAG_PSG1                    = "$$TAG_PSG1";
 MERCH_FLAVOR_PSG1                 = "See that Baron over there? Now you don't.";
 
+// Queen Scattergun
+MERCH_CAT_QUEEN                   = "VIRID Inc.";
+MERCH_TAG_QUEEN                   = "$$QUEEN_TAG";
+MERCH_FLAVOR_QUEEN                = "If they don't kneel, make them!";
+
 // Railgun
 MERCH_CAT_RAILGUN                 = "$$MERCH_CAT_WEAPON_HEAVY";
 MERCH_TAG_RAILGUN                 = "$$TAG_RAILGUN";
@@ -1879,6 +2073,11 @@ MERCH_CAT_REVOLVER                = "$$MERCH_CAT_WEAPON_REVOLVER";
 MERCH_TAG_REVOLVER                = "$$TAG_REVOLVER";
 MERCH_FLAVOR_REVOLVER             = "It's high noon.";
 
+// Ripper Chaingun
+MERCH_CAT_RIPPER                  = "$$MERCH_CAT_WEAPON_HEAVY";
+MERCH_TAG_RIPPER                  = "$$TAG_RIPPER";
+MERCH_FLAVOR_RIPPER               = "Make those demon bastards pay.";
+
 // Rocket Launcher
 MERCH_CAT_ROCKETLAUNCHER          = "$$MERCH_CAT_WEAPON_EXPLOSIVE";
 MERCH_TAG_ROCKETLAUNCHER          = "$$TAG_RL";
@@ -1894,10 +2093,15 @@ MERCH_CAT_RUGER1022               = "$$MERCH_CAT_WEAPON_RIFLE";
 MERCH_TAG_RUGER1022               = "$$TAG_BUGERM22";
 MERCH_FLAVOR_RUGER1022            = "Gone from plinkin\" beer cans to plinkin\" babuins.";
 
-//Sabre
+// Sabre
 MERCH_CAT_SABRE                   = "$$MERCH_CAT_WEAPON_MELEE";
-MERCH_TAG_SABRE                   = "Cavalry Sabre";
+MERCH_TAG_SABRE                   = "$$TAG_SABRE";
 MERCH_FLAVOR_SABRE                = "Sheath not included. trust me, you might want one.";
+
+// Satya
+MERCH_CAT_SATYA                   = "VIRID Inc.";
+MERCH_TAG_SATYA                   = "$$TAG_SATYA";
+MERCH_FLAVOR_SATYA                = "Conventional ammo is so last year. So how about hardened, concentrated light?";
 
 // Savage 99
 MERCH_CAT_SAVAGE99                = "$$MERCH_CAT_WEAPON_RIFLE";
@@ -1924,10 +2128,20 @@ MERCH_CAT_SCORPION                = "$$MERCH_CAT_WEAPON_HEAVY";
 MERCH_TAG_SCORPION                = "$$TAG_SCORPION";
 MERCH_FLAVOR_SCORPION             = "Deletes just about anything.";
 
+// Scythe
+MERCH_CAT_SCYTHE                  = "$$MERCH_CAT_ARTIFACT";
+MERCH_TAG_SCYTHE                  = "$$TAG_SCYTHE";
+MERCH_FLAVOR_SCYTHE               = "I was told this thing is special, but it just gives me the creeps, man. Please take it.";
+
 // SHAK12
 MERCH_CAT_SHAK12                  = "$$MERCH_CAT_WEAPON_RIFLE";
-MERCH_TAG_SHAK12                  = "$$PEPPER_TAG_SHAK12";
-MERCH_FLAVOR_SHAK12               = "";
+MERCH_TAG_SHAK12                  = "$$TAG_SHAK12";
+MERCH_FLAVOR_SHAK12               = "$$LEETFLAVOR_SHAK";
+
+// Shell Cannon
+MERCH_CAT_SCANNON                 = "VIRID Inc.";
+MERCH_TAG_SCANNON                 = "$$TAG_SCANNON";
+MERCH_FLAVOR_SCANNON              = "Ooough... Shell Shock!";
 
 // Sig-Cow
 MERCH_CAT_SIGCOW                  = "$$MERCH_CAT_WEAPON_CARBINE";
@@ -1939,6 +2153,11 @@ MERCH_CAT_SAREVOLVER              = "$$MERCH_CAT_WEAPON_REVOLVER";
 MERCH_TAG_SAREVOLVER              = "$$TAG_SINGLEACTREV";
 MERCH_FLAVOR_SAREVOLVER           = "This thing probably belonged to one of your ancestors. Hope it still shoots well.";
 
+// Six-12
+MERCH_CAT_SIX12                   = "$$MERCH_CAT_WEAPON_SHOTGUN";
+MERCH_TAG_SIX12                   = "$$TAG_SIX12";
+MERCH_FLAVOR_SIX12                = "The magazine! It spins!";
+
 // Slayer
 MERCH_CAT_SLAYER                  = "$$MERCH_CAT_WEAPON_SHOTGUN";
 MERCH_TAG_SLAYER                  = "$$TAG_SLAYER";
@@ -1949,20 +2168,20 @@ MERCH_CAT_SLEDGEHAMMER            = "$$MERCH_CAT_WEAPON_MELEE";
 MERCH_TAG_SLEDGEHAMMER            = "$$TAG_SLEDGEHAMMER";
 MERCH_FLAVOR_SLEDGEHAMMER         = "A hefty master key for any locked doors (or demons), doorbuster be damned.";
 
-// Six-12
-MERCH_CAT_SIX12                   = "$$MERCH_CAT_WEAPON_SHOTGUN";
-MERCH_TAG_SIX12                   = "$$TAG_SIX12";
-MERCH_FLAVOR_SIX12                = "The magazine! It spins!";
-
 // SMG
 MERCH_CAT_SMG                     = "$$MERCH_CAT_WEAPON_SMG";
-MERCH_TAG_SMG                     = "MP-46 9x22mm Heavy Automatic Pistol";
+MERCH_TAG_SMG                     = "$$TAG_SMG";
 MERCH_FLAVOR_SMG                  = "Silent, but deadly... If you shoot it for long enough, that is.";
 
 // Snubnose Revolver
 MERCH_CAT_SNUBNOSE                = "$$MERCH_CAT_WEAPON_REVOLVER";
 MERCH_TAG_SNUBNOSE                = "$$TAG_SNUBNOSE";
 MERCH_FLAVOR_SNUBNOSE             = "Hands up! Grab air, you babies! Or I'll squeeze this thing, and I don't mean maybe!";
+
+// SPAS-12
+MERCH_CAT_SPAS12                  = "$$MERCH_CAT_WEAPON_SHOTGUN";
+MERCH_TAG_SPAS12                  = "$$TAG_SPAS12";
+MERCH_FLAVOR_SPAS12               = "Kill 6 birds with one, err, shot.";
 
 // SPNKR
 MERCH_CAT_SPNKR                   = "$$MERCH_CAT_WEAPON_EXPLOSIVE";
@@ -2029,6 +2248,11 @@ MERCH_CAT_USP45                   = "$$MERCH_CAT_WEAPON_HANDGUN";
 MERCH_TAG_USP45                   = "$$TAG_USP";
 MERCH_FLAVOR_USP45                = "When you want modern performance and MUH TWO WORLD WARS.";
 
+// Vaswani
+MERCH_CAT_VASWANI                 = "VIRID Inc.";
+MERCH_TAG_VASWANI                 = "$$TAG_VASWANI";
+MERCH_FLAVOR_VASWANI              = "May or may not come with a scope. May or may not be broken as well.";
+
 // Vera
 MERCH_CAT_VERA                    = "$$MERCH_CAT_WEAPON_HEAVY";
 MERCH_TAG_VERA                    = "$$PEPPER_TAG_VERA";
@@ -2067,7 +2291,7 @@ MERCH_FLAVOR_WYVERN               = "No more \"WIIW\".";
 // Yeyuze
 MERCH_CAT_YEYUZE                  = "$$MERCH_CAT_WEAPON_EXPLOSIVE";
 MERCH_TAG_YEYUZE                  = "$$PEPPER_TAG_YEYUZE";
-MERCH_FLAVOR_YEYUZE               = "Yes, you CAN slam-fire this one!";
+MERCH_FLAVOR_YEYUZE               = "$$LEETFLAVOR_YEYUZE";
 
 // Yurei
 MERCH_CAT_YUREI                   = "$$MERCH_CAT_WEAPON_SMG";
